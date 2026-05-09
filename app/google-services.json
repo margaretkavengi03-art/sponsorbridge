@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "254933604867",
+    "project_id": "sponsor-bridge",
+    "storage_bucket": "sponsor-bridge.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254933604867:android:f10ed0d73c1ce9e1d00c36",
+        "android_client_info": {
+          "package_name": "com.margaret.sponsorbridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGrDPQXNk7eJcOWxCUQiq-UyyqiohytwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
